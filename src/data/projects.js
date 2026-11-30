@@ -1,5 +1,35 @@
 export const projects = [
   {
+    id: 9,
+    title: "Study The Way",
+    description: "A hobbyist Bible study app. Explore Scripture through curated topic threads, from Creation to Modern Application.",
+    tags: ["Bible", "Study", "Free Tools"],
+    images: [
+      "StudyTheWay1.png",
+      "StudyTheWay2.png"
+    ],
+    link: "https://studytheway.online"
+  },
+  {
+    id: 10,
+    title: "Bumplz",
+    description: "The bounciest auto-battler ever. Build a squad of up to nine Bumplz, outfit them, and let physics decide the fight. Available free on iOS.",
+    tags: ["Physics", "Auto-Battler", "iOS"],
+    images: [
+      "https://bumplz.com/art/jawbreaker-icon.jpg",
+      "https://bumplz.com/art/1-ball.webp",
+      "https://bumplz.com/art/orange.webp",
+      "https://bumplz.com/art/pea.webp",
+      "https://bumplz.com/art/dragonfruit.webp",
+      "https://bumplz.com/art/cantaloupe.webp",
+      "https://bumplz.com/art/jawbreaker.webp"
+    ],
+    link: "https://apps.apple.com/us/app/bumplz-physics-auto-battler/id6792802669",
+    linkLabel: "View on App Store",
+    link2: "https://bumplz.com",
+    link2Label: "View Website"
+  },
+  {
     id: 1,
     title: "Gripah",
     description: "The premier private personal budgeting utility app. Available on iOS now.",
@@ -13,18 +43,6 @@ export const projects = [
       "https://gripah.com/Screenshots/IMG_6251.PNG"
     ],
     link: "https://gripah.com"
-  },
-  {
-    id: 2,
-    title: "Brozato Symbol Watcher",
-    description: "A web app, REST api, and test automation solution demonstrating modern test automation best practices.",
-    tags: ["GitLab CI/CD", "Test Automation", "TypeScript"],
-    images: [
-      "BrozatoPseudoLogo.JPG",
-      "BrozatoScreenshot.JPG"
-    ],
-    link: "https://brozato.com",
-    link2: "https://gitlab.com/brozato"
   },
   {
     id: 3,

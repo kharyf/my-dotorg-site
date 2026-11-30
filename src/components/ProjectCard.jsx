@@ -28,11 +28,11 @@ const ProjectCard = ({ project, index }) => {
                 </div>
                 
                 <a href={project.link} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                  View Project
+                  {project.linkLabel || "View Project"}
                 </a>
                 {project.link2 && (
                   <a href={project.link2} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                    View GitLab
+                    {project.link2Label || "View GitLab"}
                   </a>
                 )}
               </div>

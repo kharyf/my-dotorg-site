@@ -9,14 +9,15 @@ I'm a neuroscientist turned indie video game developer turned test automation en
 ## Featured Projects
 
 ### Games
+- **Bumplz** - Physics auto-battler on iOS
 - **I'm Calling The Cops!** - First-person cartoony action strategy game on Steam
 - **Ramen** - Action FPS game on Steam
 - **The Norse Coast** - Under-sea FPS strategy game on Itch.io
 - **Innie The Outie** - Action/strategy game on Itch.io
 
 ### Web Apps
+- **Study The Way** - Hobbyist Bible study app
 - **Gripah** - Private personal budgeting utility app (iOS/Android)
-- **Brozato Symbol Watcher** - Test automation solution with REST API
 - **Loxiauto** - ISTQB certification practice exams
 
 ### Other
